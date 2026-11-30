@@ -15,6 +15,7 @@ Skill 的目录格式和工程流程放在 [skills/](../skills/)。把提示词�
 - [不同模型的提示词适配](./model-adaptation.md)：补写 OpenAI 推理模型「不要强行一步步想」、Anthropic 优先用内置思考、Gemini 3 的直接简洁写法，以及 DeepSeek 官方思考模式文档实际写到（和没写到）的内容。未做跨产品实测。
 - [给 Codex 写提示词：当次指令和项目说明不要混在一起](./codex-prompts.md)：根据 OpenAI 官方 Codex 文档，区分这一次对话里怎么下指令，和哪些话应写进 `AGENTS.md`。附两个改写模板。未实测。入口、安装、审批和技能仍见 [ai-tools/codex/](../ai-tools/codex/)。
 - [给 ChatGPT 写视觉设计与出图提示词](./visual-design-prompts.md)：根据 OpenAI / ChatGPT 官方图像文档，说明怎样写清用途、主体、风格和限制，怎样处理图内文字，以及如何一次只改一样。附社团插画和工作牌两个改写模板（未实测）。
+- [Claude Code 创始人的提示词与 Agent 工作法](./boris-cherny-claude-code-talk.md)：根据 B 站转载的 Boris Cherny 英语分享音频转写，整理他建议的先问答再改代码、写代码前先计划、短的 `CLAUDE.md`，以及反馈回路。未看画面，未实际安装评测。
 
 ## 以后怎么加笔记
 
@@ -32,5 +33,5 @@ Skill 的目录格式和工程流程放在 [skills/](../skills/)。把提示词�
 ## 元数据
 
 - 更新时间：2026-11-30（Asia/Shanghai）
-- 来源：本目录当前文件清单（本索引及已入库的九篇主题笔记）；分类范围来自知识库结构规划；对照测试仍以 [对照测试报告](./comparative-tests.md) 为准；各新笔记的核对程度见各自文末
+- 来源：本目录当前文件清单（本索引及已入库的十篇主题笔记）；分类范围来自知识库结构规划；对照测试仍以 [对照测试报告](./comparative-tests.md) 为准；分享笔记的核对程度见 [该篇元数据](./boris-cherny-claude-code-talk.md)；其余笔记的核对程度见各自文末
 - 信息可信度：索引已按当前文件清单更新。已入库笔记的核对程度见各篇文末元数据
