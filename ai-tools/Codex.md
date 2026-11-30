@@ -4,6 +4,8 @@
 
 本篇对照官方学习文档与帮助中心整理，查询日期为 2026-11-25（Asia/Shanghai）。本轮没有登录或在本地运行 Codex，不能当作已经实测成功，也不标 Verified。
 
+另见 [给 Codex 写提示词：当次指令和项目说明不要混在一起](../prompt-engineering/codex-prompts.md)，说明何时写在当次对话、何时写进 `AGENTS.md`。
+
 ## 入口
 
 - **ChatGPT 应用中的 Codex：** 在 [ChatGPT 桌面应用](https://learn.chatgpt.com/docs/quickstart) 的产品选择里选 Codex，用于带代码库上下文的开发工作。网页和手机可以查看或继续 Codex Cloud 任务；手机还可通过 Remote 标签与受支持的桌面 Codex 对话交互。
@@ -37,7 +39,7 @@
 
 ## 元数据
 
-- 更新时间：2026-11-25（Asia/Shanghai）
+- 更新时间：2026-11-30（Asia/Shanghai）
 - 来源：
   - [Quickstart](https://learn.chatgpt.com/docs/quickstart)
   - [Codex CLI](https://learn.chatgpt.com/docs/codex/cli)
@@ -48,7 +50,8 @@
   - [GPT-6 and other models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt)
   - [ChatGPT and OpenAI API supported countries and territories](https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories)
   - [Agent approvals & security](https://learn.chatgpt.com/docs/agent-approvals-security)
-- 信息可信度：部分核对。对照官方文档的入口、定位和限制为 Officially Documented。本轮未安装、未登录、未运行 Codex，所有上手结果均为 Unverified。未核对手表价或具体额度
+  - 2026-11-30 仅增加指向 [给 Codex 写提示词：当次指令和项目说明不要混在一起](../prompt-engineering/codex-prompts.md) 的参见句。未重新核对上文官方文档，未安装或运行 Codex，未核价格。
+- 信息可信度：部分核对。对照官方文档的入口、定位和限制为 Officially Documented。本轮未安装、未登录、未运行 Codex，所有上手结果均为 Unverified。未核对手表价或具体额度。2026-11-30 的修改只增加上述参见链接，不改变 2026-11-25 的核对范围。
 - 平台：已核对官方文档中的 ChatGPT 桌面应用（含 Windows）、VS Code 兼容编辑器、CLI，以及 WSL2。未实测具体机型或发行版
 - 技能门槛：会打开一个项目文件夹，并愿意检查它改了哪些文件。使用 CLI 需要会在终端里进入目录并运行一条命令。不是必须先有计算机专业背景，但 Codex 本身面向编程任务
 - 费用：免费 / 付费 / API 计费。可用 ChatGPT 方案登录，也可用 API 密钥（官方写明部分功能可能不可用）。Work 与 Codex 共用用量结构。未核对手表价，故不写入金额
