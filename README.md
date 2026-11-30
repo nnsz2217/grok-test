@@ -23,7 +23,7 @@
 | 目录 | 收录什么 | 当前状态 |
 | --- | --- | --- |
 | [skills/](skills/) | 全球 AI Skills 生态：开源 Skills、官方 Skills、Skill Engineering、可复用编写方法、平台兼容性 | 第一批已入库：官方 Skills、Skill Engineering 指南、推荐分级。开源合集与分类专题、完整跨平台比较尚未检索 |
-| [prompt-engineering/](prompt-engineering/) | 高级提示词：设计方法、复杂任务、结构化输出、长任务、优化与测试、可复制案例 | 已有设计方法、结构化输出、学习研究案例与对照测试；本批新增 Claude Code 创始人分享笔记。复杂任务拆解、长任务、提示词优化测试等主题仍待补充 |
+| [prompt-engineering/](prompt-engineering/) | 高级提示词：设计方法、复杂任务、结构化输出、长任务、优化与测试、可复制案例 | 已有设计方法、结构化输出、学习研究案例与对照测试；另有复杂任务与长任务、优化与测试、不同模型适配、Codex 提示词、视觉设计与出图提示词，以及 Claude Code 创始人分享笔记。更大的独立案例库仍待补充 |
 | [ai-tools/](ai-tools/) | ChatGPT、Codex、Grok、DeepSeek、Claude、Gemini 等工具的高级用法 | 已有 ChatGPT、Claude、Grok、Codex 总览，以及 ChatGPT、Grok、Codex 的部分技巧笔记。Claude 技巧正文、Gemini 与 DeepSeek 总览等仍待补充，以该目录索引为准 |
 | [ai-agents/](ai-agents/) | 可直接使用的实用 Agent（浏览器、桌面、搜索、文档、个人效率），重实际价值 | 已有若干主题笔记，以该目录索引为准 |
 | [automation/](automation/) | 可复用的 AI 自动化工作流 | 已有若干工作流笔记，以该目录索引为准 |
@@ -50,7 +50,15 @@
 
 - [Claude Code 创始人的提示词与 Agent 工作法](prompt-engineering/boris-cherny-claude-code-talk.md)
 
-  根据 2026-11-30 对 B 站转载视频 [BV1BpEh6YEDU](https://www.bilibili.com/video/BV1BpEh6YEDU) 的英语音频转写，整理 Boris Cherny 建议的先问答再改代码、写代码前先计划、短的 `CLAUDE.md` 和反馈回路。没有看画面，也没有实际安装或评测 Claude Code。提示词目录里还有设计方法、结构化输出、学习研究案例与对照测试，入口见 [prompt-engineering/](prompt-engineering/)。
+  根据 2026-11-30 对 B 站转载视频 [BV1BpEh6YEDU](https://www.bilibili.com/video/BV1BpEh6YEDU) 的英语音频转写，整理 Boris Cherny 建议的先问答再改代码、写代码前先计划、短的 `CLAUDE.md` 和反馈回路。没有看画面，也没有实际安装或评测 Claude Code。入口见 [prompt-engineering/](prompt-engineering/)。
+
+- [提示词目录](prompt-engineering/)
+
+  `main` 上已有设计方法、结构化输出、学习研究案例和对照测试。另有五篇，来源为官方文档，文内模板为改写且未实测：[复杂任务如何拆开写，以及长任务怎样中途核对](prompt-engineering/complex-and-long-tasks.md)、[优化与测试：怎样判断一版提示更好](prompt-engineering/optimization-and-testing.md)、[不同模型的提示词适配](prompt-engineering/model-adaptation.md)、[给 Codex 写提示词](prompt-engineering/codex-prompts.md)、[给 ChatGPT 写视觉设计与出图提示词](prompt-engineering/visual-design-prompts.md)。
+
+- [AI 工具](ai-tools/)、[AI Agent](ai-agents/)、[自动化](automation/)
+
+  这三类在 `main` 上已有主题笔记，入口和核对范围以各目录索引为准。前沿目录仍只有索引；资料目录仍是约定，没有外部资料汇编。
 
 ## 使用约定
 
@@ -62,5 +70,5 @@
 ## 元数据
 
 - 更新时间：2026-11-30（Asia/Shanghai）
-- 来源：仓库既有结构与 `main` 上已有文件清单；本批新增 `prompt-engineering/boris-cherny-claude-code-talk.md`；根目录 `ai-skill-engineering-guide.md` 本批未改
+- 来源：仓库既有结构与 `main` 上已有文件清单；`prompt-engineering/` 已有五篇提示词笔记（复杂任务与长任务、优化与测试、模型适配、Codex 提示词、视觉设计与出图）；本批新增 `prompt-engineering/boris-cherny-claude-code-talk.md`；根目录 `ai-skill-engineering-guide.md` 本批未改
 - 信息可信度：目录状态已按 `main` 现有文件和本批新增笔记更新。各主题事实以对应笔记自己的核对范围为准

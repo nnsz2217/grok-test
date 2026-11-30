@@ -2,6 +2,8 @@
 
 这篇说明怎样进入 ChatGPT、它适合帮大学生做什么，以及官方已经写明的限制。不展开模型原理，也不写入未核对的价格或套餐金额。ChatGPT 里的 Codex 模式不在本篇范围内，以后单独写。
 
+另见 [给 ChatGPT 写视觉设计与出图提示词](../prompt-engineering/visual-design-prompts.md)，说明怎样写图像和设计提示。
+
 ## 入口
 
 - 网页：[chatgpt.com](https://chatgpt.com)。在支持地区，有时可以先试用再注册账号。
@@ -44,7 +46,7 @@
 
 ## 元数据
 
-- 更新时间：2026-11-25（Asia/Shanghai）
+- 更新时间：2026-11-30（Asia/Shanghai）
 - 来源：
   - [What is ChatGPT: FAQ](https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq)
   - [The ChatGPT home page](https://help.openai.com/en/articles/9125172-the-chatgpt-home-page)
@@ -57,7 +59,8 @@
   - [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
   - 本库补充的高级技巧目录：[chatgpt/](./chatgpt/)、[advanced-usage-index.md](./advanced-usage-index.md)。这些笔记对照官方文档整理，本轮没有登录实操，不能当作上手使用。
   - 2026-11-25 研究环境访问：对 https://chatgpt.com 的一次 HTTP 请求（公网出口位于中国浙江省宁波市；返回 403）。不是官方文档，未登录，未做功能测试。
-- 信息可信度：部分核对。对照官方文档的事实（含截至 2026-11-25 的支持地区名单，未列出中国大陆、香港特别行政区和澳门特别行政区）状态为 Officially Documented。2026-11-25 新增的研究环境访问记录（https://chatgpt.com 返回 HTTP 403；未登录、未做功能测试）以及本轮未测 Codex，状态均为 Unverified，不能当作上手使用。本篇新增的高级技巧目录链接指向同批对照官方文档整理的笔记，同样未经登录实测。未核对手表价或各方案具体配额。Windows 桌面应用的适用方案，两处官方说明不一致，已在正文标明。
+  - 2026-11-30 仅增加指向 [给 ChatGPT 写视觉设计与出图提示词](../prompt-engineering/visual-design-prompts.md) 的参见句。未重新核对上文官方文档，未实际出图，未核价格。
+- 信息可信度：部分核对。对照官方文档的事实（含截至 2026-11-25 的支持地区名单，未列出中国大陆、香港特别行政区和澳门特别行政区）状态为 Officially Documented。2026-11-25 新增的研究环境访问记录（https://chatgpt.com 返回 HTTP 403；未登录、未做功能测试）以及本轮未测 Codex，状态均为 Unverified，不能当作上手使用。本篇新增的高级技巧目录链接指向同批对照官方文档整理的笔记，同样未经登录实测。未核对手表价或各方案具体配额。Windows 桌面应用的适用方案，两处官方说明不一致，已在正文标明。2026-11-30 的修改只增加上述参见链接，不改变 2026-11-25 的核对范围。
 - 平台：已核对官方文档中的网页 chatgpt.com、iOS / Android 应用，以及 Windows 10（17763.0 或更高）上的官方桌面应用说明。2026-11-25 研究环境对 chatgpt.com 的请求返回 HTTP 403，未做功能测试。未实测具体机型。
 - 技能门槛：会用浏览器访问网站、注册或登录账号，并能用中文或英文写出自己的任务。不需要编程。
 - 费用：免费 / 付费。官方写明有 Free，以及 Plus、Pro、Business、Enterprise 等付费或团队方案；未核对具体价格，故不写入金额。
