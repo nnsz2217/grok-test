@@ -2,6 +2,8 @@
 
 这篇说明怎样进入 Claude（Anthropic 的对话助手）、它适合帮大学生做什么，以及官方已经写明的限制。不展开模型原理，也不写入未核对的价格或套餐金额。Claude Code 的用法不在本篇范围内，只在涉及共用额度时提到。
 
+另见 [Claude Code 创始人的提示词与 Agent 工作法](../prompt-engineering/boris-cherny-claude-code-talk.md)：那是提示词目录里对一场分享的整理，不是本篇的安装步骤或操作手册。
+
 ## 入口
 
 - 网页：[claude.ai](https://claude.ai)，用浏览器即可开始对话。
@@ -41,7 +43,7 @@
 
 ## 元数据
 
-- 更新时间：2026-11-25（Asia/Shanghai）
+- 更新时间：2026-11-30（Asia/Shanghai）
 - 来源：
   - [Get started with Claude](https://support.claude.com/en/articles/8114491-get-started-with-claude)
   - [What interfaces can I use to access Claude?](https://support.claude.com/en/articles/8114487-what-interfaces-can-i-use-to-access-claude)
@@ -51,7 +53,8 @@
   - [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)
   - [Getting started with Claude · Claude Academy](https://academy.claude.com/tutorials/getting-started-with-claude)
   - 2026-11-25 研究环境访问：打开 https://claude.ai（公网出口位于中国浙江省宁波市；HTTP 200，并重定向到 https://claude.com/app-unavailable-in-region#_）。不是官方文档，未登录，未做功能测试。
-- 信息可信度：部分核对。对照官方文档的事实（含截至 2026-11-25 的支持地点名单，未列出中国大陆、香港特别行政区和澳门特别行政区）状态为 Officially Documented。2026-11-25 新增的研究环境访问记录（打开 https://claude.ai 返回 HTTP 200，并重定向到地区不可用页面；未登录、未做功能测试）状态为 Unverified，不能当作上手使用。未核对手表价或各方案具体消息条数。网页搜索在各方案上的默认开关来自 Claude Academy，不是帮助中心同一条目，已单独标注来源。
+  - 2026-11-30 仅增加指向 [Claude Code 创始人的提示词与 Agent 工作法](../prompt-engineering/boris-cherny-claude-code-talk.md) 的参见句。未重新核对上文官方文档，未安装或评测 Claude Code，未核价格。
+- 信息可信度：部分核对。对照官方文档的事实（含截至 2026-11-25 的支持地点名单，未列出中国大陆、香港特别行政区和澳门特别行政区）状态为 Officially Documented。2026-11-25 新增的研究环境访问记录（打开 https://claude.ai 返回 HTTP 200，并重定向到地区不可用页面；未登录、未做功能测试）状态为 Unverified，不能当作上手使用。未核对手表价或各方案具体消息条数。网页搜索在各方案上的默认开关来自 Claude Academy，不是帮助中心同一条目，已单独标注来源。2026-11-30 的修改只增加上述参见链接，不改变 2026-11-25 的核对范围。
 - 平台：已核对官方文档中的网页 claude.ai、iOS / Android 应用，以及 Windows 10 或更高版本可安装 Claude Desktop 的说明。2026-11-25 研究环境打开 claude.ai 得到 HTTP 200 并重定向到地区不可用页面，未做功能测试。未实测具体机型。
 - 技能门槛：会用浏览器访问网站、注册或登录账号，并能用中文或英文说明自己的任务。不需要编程。使用须年满 18 岁。
 - 费用：免费 / 付费。官方写明有免费方案，以及 Pro、Max、Ultra、Team、Enterprise 等付费或团队方案；未核对具体价格，故不写入金额。
